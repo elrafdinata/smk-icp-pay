@@ -1,0 +1,9 @@
+<?php
+/**
+ * Export data siswa ke file Excel kompatibel (.xls HTML table).
+ */
+require_once __DIR__ . '/../includes/auth.php';require_role(array('admin','petugas'));require_once __DIR__ . '/../config/database.php';require_once __DIR__ . '/../config/helper.php';
+$result=mysqli_query($conn,'SELECT s.nis,s.nisn,s.nama_siswa,s.jenis_kelamin,s.tempat_lahir,s.tanggal_lahir,s.no_telepon,s.email,s.nama_wali,s.no_telepon_wali,s.tanggal_masuk,s.status,k.nama_kelas,j.nama_jurusan FROM siswa s INNER JOIN kelas k ON k.id=s.id_kelas INNER JOIN jurusan j ON j.id=k.id_jurusan ORDER BY s.nama_siswa');
+header('Content-Type: application/vnd.ms-excel; charset=utf-8');header('Content-Disposition: attachment; filename=data_siswa_'.date('Ymd_His').'.xls');
+?>
+<html><head><meta charset="utf-8"></head><body><table border="1"><thead><tr><th>NIS</th><th>NISN</th><th>Nama Siswa</th><th>Jenis Kelamin</th><th>Tempat Lahir</th><th>Tanggal Lahir</th><th>Kelas</th><th>Jurusan</th><th>Telepon</th><th>Email</th><th>Nama Wali</th><th>Telepon Wali</th><th>Tanggal Masuk</th><th>Status</th></tr></thead><tbody><?php if($result):while($row=mysqli_fetch_assoc($result)):?><tr><td><?php echo e($row['nis']); ?></td><td><?php echo e($row['nisn']); ?></td><td><?php echo e($row['nama_siswa']); ?></td><td><?php echo e($row['jenis_kelamin']); ?></td><td><?php echo e($row['tempat_lahir']); ?></td><td><?php echo e($row['tanggal_lahir']); ?></td><td><?php echo e($row['nama_kelas']); ?></td><td><?php echo e($row['nama_jurusan']); ?></td><td><?php echo e($row['no_telepon']); ?></td><td><?php echo e($row['email']); ?></td><td><?php echo e($row['nama_wali']); ?></td><td><?php echo e($row['no_telepon_wali']); ?></td><td><?php echo e($row['tanggal_masuk']); ?></td><td><?php echo e($row['status']); ?></td></tr><?php endwhile;endif;?></tbody></table></body></html>

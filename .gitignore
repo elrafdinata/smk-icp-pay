@@ -1,0 +1,44 @@
+# ============================================================
+# SMK ICP PAY - Git Ignore
+# ============================================================
+
+# File sistem Windows dan macOS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File konfigurasi lokal / kredensial
+.env
+.env.*
+config/database.local.php
+
+# File upload logo sekolah
+assets/uploads/logo/*
+!assets/uploads/logo/.gitkeep
+
+# File upload avatar pengguna
+assets/uploads/avatar/*
+!assets/uploads/avatar/.gitkeep
+
+# File upload bukti pembayaran
+assets/uploads/bukti-pembayaran/*
+!assets/uploads/bukti-pembayaran/.gitkeep
+
+# File cache dan log
+*.log
+.cache/
+tmp/
+temp/
+
+# File backup lokal
+*.bak
+*.tmp
+*.zip
+
+# Dependency yang tidak perlu diupload
+node_modules/
+vendor/
+
+# File VS Code lokal
+.vscode/*.log
+.vscode/settings.json

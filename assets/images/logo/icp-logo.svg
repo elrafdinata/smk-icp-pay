@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 210" role="img" aria-labelledby="title description">
+  <title id="title">Logo SMK ICP</title><desc id="description">Lambang sekolah SMK Insan Cendekia Parung Panjang</desc>
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e56d6"/><stop offset="1" stop-color="#061c50"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9d56d"/><stop offset="1" stop-color="#bd8415"/></linearGradient>
+  </defs>
+  <path d="M90 6 163 29v65c0 49-30 87-73 108C47 181 17 143 17 94V29L90 6Z" fill="url(#shield)" stroke="#fff" stroke-width="7"/>
+  <path d="M32 41h116M31 46h118" stroke="#86b7ff" stroke-width="2" opacity=".7"/>
+  <text x="90" y="70" fill="#fff" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle">SMK</text>
+  <text x="90" y="112" fill="#fff" font-family="Georgia, serif" font-size="47" font-weight="700" text-anchor="middle">ICP</text>
+  <path d="M53 132c13-5 25-5 37 1 12-6 24-6 37-1v21c-12-5-24-5-37 2-13-7-25-7-37-2v-21Z" fill="#fff"/>
+  <path d="M56 136c12-3 23-2 34 3v12c-11-5-22-6-34-3v-12Zm68 0c-12-3-23-2-34 3v12c11-5 22-6 34-3v-12Z" fill="#79a8f6"/>
+  <path d="M43 161c12 16 28 24 47 28M137 161c-12 16-28 24-47 28" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="43" cy="160" r="4" fill="#f6d16b"/><circle cx="137" cy="160" r="4" fill="#f6d16b"/>
+</svg>

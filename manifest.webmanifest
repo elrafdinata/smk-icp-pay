@@ -1,0 +1,10 @@
+{
+  "name": "SMK ICP PAY",
+  "short_name": "ICP PAY",
+  "start_url": "/smk-icp-pay/",
+  "display": "standalone",
+  "background_color": "#f5f8fc",
+  "theme_color": "#075ff2",
+  "description": "Sistem Informasi Pembayaran SPP SMK ICP",
+  "icons": [{"src":"/smk-icp-pay/assets/images/logo/icp-logo.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
